@@ -58,10 +58,11 @@ const coverFor = (slug, suffix = "") =>
 
 const entries = [
   {
-    preview: true,
+    // The live site sends X-Frame-Options: DENY, so it can't be embedded.
+    preview: false,
     slug: "shitblej",
     title: "Shitblej",
-    links: { live: "https://shitblej.netlify.app", github: null },
+    links: { live: "https://shitblej.store", github: null },
     private: true,
     problem:
       "A peer-to-peer marketplace for second-hand goods in Kosovo, replacing Facebook-group trading with searchable listings, graded conditions and a server-enforced offer-to-order flow.",
