@@ -8,7 +8,7 @@
  * load data from a slow back end.
  */
 export const covers = [
-  { slug: "shitblej", url: "https://shitblej.netlify.app", wait: 6000 },
+  { slug: "shitblej", url: "https://shitblej.store", wait: 6000 },
   { slug: "alfa-rent", url: "https://alfa-rent.vercel.app" },
   { slug: "minimalist-e-commerce", url: "https://endrits-e-commerce.netlify.app" },
   { slug: "alfa-trade", url: "https://alfa-trade.netlify.app" },
